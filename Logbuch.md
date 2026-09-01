@@ -1,6 +1,6 @@
 ### 01.09.26
 
-GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen.
+GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen."WATT?"
 
 ### Nächste Schritte
 
