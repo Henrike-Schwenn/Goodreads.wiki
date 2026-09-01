@@ -1,0 +1,9 @@
+### 01.09.26
+
+GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen.
+
+### Nächste Schritte
+
+- [ ] Übersicht über Tabelle books: Anzahl Einträge, Spalten
+- [ ] Nur die ersten 100 Zeilen anziegen
+- [ ] Einträge auswählen: Autor, Sterne, Autor und Sterne
