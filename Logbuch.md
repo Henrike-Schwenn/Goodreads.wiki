@@ -2,6 +2,8 @@
 
 GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen."WATT?"
 
+### 03.09.26
+
 ### Nächste Schritte
 
 - [ ] Übersicht über Tabelle books: Anzahl Einträge, Spalten
