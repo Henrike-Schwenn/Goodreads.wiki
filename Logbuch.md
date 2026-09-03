@@ -4,6 +4,9 @@ GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen."WAT
 
 ### 03.09.26
 
+- Spalten der Tabelle books mit .schema
+- Anzahl der Zeilen der Tabelle books mit SELECT COUNT(*) FROM books "WATT?"
+
 ### Nächste Schritte
 
 - [ ] Übersicht über Tabelle books: Anzahl Einträge, Spalten
