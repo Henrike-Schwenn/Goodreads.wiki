@@ -6,6 +6,7 @@ GetreuerHirnboy schafft es nicht, die Tabelle books vollständig anzuzeigen."WAT
 
 - Spalten der Tabelle books mit .schema
 - Anzahl der Zeilen der Tabelle books mit SELECT COUNT (*) FROM books "WATT?"
+- books im Texteditor öffnen: 45641 Einträge sind zu viel für GetreuerHirnboy
 
 ### Nächste Schritte
 
